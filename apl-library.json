@@ -1,0 +1,20 @@
+{
+  "name": "questionary",
+  "package": "questionary",
+  "version": "1.0.0",
+  "title": "مكتبة questionary — أسئلة تفاعلية للغة APL",
+  "description": "أسئلة تفاعلية. كلمات عربية للغة APL تلف حزمة questionary.",
+  "entry": "questionary_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "questionary"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "questionary"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-questionary"
+}
